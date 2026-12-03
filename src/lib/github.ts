@@ -30,7 +30,7 @@ export interface GitHubRepo {
   };
 }
 
-export const GITHUB_USERNAME = 'uz-it-one';
+export const GITHUB_USERNAME = 'uzitone';
 
 export const FALLBACK_PROFILE: GitHubProfile = {
   login: 'uz-it-one',

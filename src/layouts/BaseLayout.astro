@@ -6,8 +6,8 @@ interface Props {
 }
 
 const {
-  title = 'uzit.one — Uz_it_one',
-  description = 'Personal portfolio and markdown blog of Uz_it_one (@uz-it-one) at Soongsil University & YOURSSU.',
+  title = 'uzit.one — Uz',
+  description = 'Personal portfolio and markdown blog of Uz (@uzitone) at Soongsil University & YOURSSU.',
   maxWidthClass = 'max-w-[860px]',
 } = Astro.props;
 
@@ -105,10 +105,10 @@ const isBlogActive = pathname.startsWith('/blog');
       <footer
         class="py-9 border-t border-light-border dark:border-dark-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-sm font-mono text-light-secondary dark:text-dark-secondary"
       >
-        <span>© {new Date().getFullYear()} uzit.one · Uz_it_one</span>
+        <span>© {new Date().getFullYear()} uzit.one · Uz</span>
         <div class="flex items-center gap-5">
           <a
-            href="https://github.com/uz-it-one"
+            href="https://github.com/uzitone"
             target="_blank"
             rel="noopener noreferrer"
             class="hover:text-light-primary dark:hover:text-dark-primary transition-colors"
